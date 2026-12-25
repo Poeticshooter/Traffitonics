@@ -1,0 +1,14 @@
+{
+  "name": "traffitonics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Traffitonics — We Drive Digitally. Digital marketing for local businesses in Wagholi, Kharadi, Hadapsar and east Pune.",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "for f in api/*.js lib/*.js public/*.js scripts/*.js tests/*.js; do [ -e \"$f\" ] || continue; echo \"check $f\"; node --check \"$f\" || exit 1; done; echo 'Syntax OK'",
+    "dev": "node scripts/dev-server.js",
+    "start": "node scripts/dev-server.js",
+    "test": "node --test \"tests/*.test.js\""
+  }
+}

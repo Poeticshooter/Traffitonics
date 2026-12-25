@@ -1,0 +1,14 @@
+{
+  "name": "Traffitonics — We Drive Digitally",
+  "short_name": "Traffitonics",
+  "description": "Digital marketing for local businesses in Wagholi, Kharadi, Hadapsar and east Pune.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f6f0",
+  "theme_color": "#0b100c",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
